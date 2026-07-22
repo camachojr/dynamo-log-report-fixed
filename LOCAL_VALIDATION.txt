@@ -1,0 +1,15 @@
+Local verifier simulation (not a Harbor run)
+
+Oracle solution:
+- pytest exit status: 0
+- tests: 4 passed, 0 failed
+- expected reward.txt: 1
+
+No-op simulation:
+- pytest exit status: 1
+- tests: 0 passed, 4 failed
+- expected reward.txt: 0
+
+Run these commands on a Docker-enabled machine for the submission evidence:
+  harbor run -p log-report -a oracle
+  harbor run -p log-report --agent nop
